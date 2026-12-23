@@ -6,7 +6,7 @@
   },
   {
     "songName": "Brooklyn Baby",
-    "singerName": "Lana Del Ray",
+    "singerName": "Lana Del Rey",
     "language": "英语"
   },
   {
@@ -16,12 +16,12 @@
   },
   {
     "songName": "Dark Paradise",
-    "singerName": "Lana Del Ray",
+    "singerName": "Lana Del Rey",
     "language": "英语"
   },
   {
     "songName": "Diet Mountain Dew",
-    "singerName": "Lana Del Ray",
+    "singerName": "Lana Del Rey",
     "language": "英语"
   },
   {
@@ -81,12 +81,12 @@
   },
   {
     "songName": "Summertime Sadness",
-    "singerName": "Lana Del Ray",
+    "singerName": "Lana Del Rey",
     "language": "英语"
   },
   {
     "songName": "Video Games",
-    "singerName": "Lana Del Ray",
+    "singerName": "Lana Del Rey",
     "language": "英语"
   },
   {
@@ -96,7 +96,7 @@
   },
   {
     "songName": "West Coast",
-    "singerName": "Lana Del Ray",
+    "singerName": "Lana Del Rey",
     "language": "英语"
   },
   {
@@ -111,7 +111,7 @@
   },
   {
     "songName": "Young and Beautiful",
-    "singerName": "Lana Del Ray",
+    "singerName": "Lana Del Rey",
     "language": "英语"
   },
   {
@@ -1530,7 +1530,7 @@
     "language": "国语"
   },
   {
-    "songName": "水之证",
+    "songName": "水の証",
     "singerName": "田中理惠",
     "language": "日语"
   },
@@ -1649,125 +1649,244 @@
     "singerName": "陈洁仪",
     "language": "国语"
   },
-    {
-      "songName": "君の知らない物语",
-      "singerName": "supercell",
-      "language": "日语"
-    },
-    {
-      "songName": "爱在西元前",
-      "singerName": "周杰伦",
-      "language": "国语"
-    },
-    {
-      "songName": "手写的从前",
-      "singerName": "周杰伦",
-      "language": "国语"
-    },
-    {
-      "songName": "寂寞的季节",
-      "singerName": "陶喆",
-      "language": "国语"
-    },
-    {
-      "songName": "流年",
-      "singerName": "王菲",
-      "language": "国语"
-    },
-    {
-      "songName": "静かな夜に",
-      "singerName": "田中理惠",
-      "language": "日语"
-    },
-    {
-      "songName": "犯错",
-      "singerName": "于贞",
-      "language": "国语"
-    },
-    {
-      "songName": "我要让你心碎",
-      "singerName": "达闻西乐队",
-      "language": "国语"
-    },
-    {
-      "songName": "大都会",
-      "singerName": "达闻西乐队",
-      "language": "国语"
-    },
-    {
-      "songName": "黑色信封",
-      "singerName": "佚名",
-      "language": "国语"
-    },
-    {
-      "songName": "如常",
-      "singerName": "草东没有派对",
-      "language": "国语"
-    },
-    {
-      "songName": "For ya",
-      "singerName": "蒋小呢",
-      "language": "国语"
-    },
-    {
-      "songName": "为你写诗",
-      "singerName": "吴克群",
-      "language": "国语"
-    },
-    {
-      "songName": "苏州河",
-      "singerName": "薛凯琪",
-      "language": "国语"
-    },
-    {
+  {
+    "songName": "君の知らない物語",
+    "singerName": "supercell",
+    "language": "日语"
+  },
+  {
+    "songName": "爱在西元前",
+    "singerName": "周杰伦",
+    "language": "国语"
+  },
+  {
+    "songName": "手写的从前",
+    "singerName": "周杰伦",
+    "language": "国语"
+  },
+  {
+    "songName": "寂寞的季节",
+    "singerName": "陶喆",
+    "language": "国语"
+  },
+  {
+    "songName": "流年",
+    "singerName": "王菲",
+    "language": "国语"
+  },
+  {
+    "songName": "静かな夜に",
+    "singerName": "田中理惠",
+    "language": "日语"
+  },
+  {
+    "songName": "犯错",
+    "singerName": "于贞",
+    "language": "国语"
+  },
+  {
+    "songName": "我要让你心碎",
+    "singerName": "达闻西乐队",
+    "language": "国语"
+  },
+  {
+    "songName": "大都会",
+    "singerName": "达闻西乐队",
+    "language": "国语"
+  },
+  {
+    "songName": "黑色信封",
+    "singerName": "佚名",
+    "language": "国语"
+  },
+  {
+    "songName": "For ya",
+    "singerName": "蒋小呢",
+    "language": "国语"
+  },
+  {
+    "songName": "为你写诗",
+    "singerName": "吴克群",
+    "language": "国语"
+  },
+  {
+    "songName": "苏州河",
+    "singerName": "薛凯琪",
+    "language": "国语"
+  },
+  {
     "songName": "Doin' Time",
-    "singerName": "Lana Del Ray",
+    "singerName": "Lana Del Rey",
     "language": "英语"
-     },
-    {
-      "songName": "不舍",
-      "singerName": "徐佳莹",
-      "language": "国语"
-    },
-    {
-      "songName": "永不失联的爱",
-      "singerName": "周兴哲",
-      "language": "国语"
-    },
-    {
-      "songName": "愿与愁",
-      "singerName": "林俊杰",
-      "language": "国语"
-    },
-    {
-      "songName": "The Only Thing Worth Fighting For",
-      "singerName": "Lera Lynn",
-      "language": "英语"
-    },
-    {
-      "songName": "The Only Thing Worth Fighting For",
-      "singerName": "Lera Lynn",
-      "language": "英语"
-    },
-    {
-      "songName": "喜欢",
-      "singerName": "张悬",
-      "language": "国语"
-    },
-    {
-      "songName": "愈合",
-      "singerName": "告五人",
-      "language": "国语"
-    },
-    {
-      "songName": "Moonchild",
-      "singerName": "King Crimson",
-      "language": "英语"
-    },
-    {
-      "songName": "你我经历的一刻",
-      "singerName": "王菲",
-      "language": "国语"
-    }
-  ]
-  
+  },
+  {
+    "songName": "不舍",
+    "singerName": "徐佳莹",
+    "language": "国语"
+  },
+  {
+    "songName": "永不失联的爱",
+    "singerName": "周兴哲",
+    "language": "国语"
+  },
+  {
+    "songName": "愿与愁",
+    "singerName": "林俊杰",
+    "language": "国语"
+  },
+  {
+    "songName": "The Only Thing Worth Fighting For",
+    "singerName": "Lera Lynn",
+    "language": "英语"
+  },
+  {
+    "songName": "喜欢",
+    "singerName": "张悬",
+    "language": "国语"
+  },
+  {
+    "songName": "愈合",
+    "singerName": "告五人",
+    "language": "国语"
+  },
+  {
+    "songName": "Moonchild",
+    "singerName": "King Crimson",
+    "language": "英语"
+  },
+  {
+    "songName": "你我经历的一刻",
+    "singerName": "王菲",
+    "language": "国语"
+  },
+  {
+    "songName": "小步舞曲",
+    "singerName": "陈绮贞",
+    "language": "国语"
+  },
+  {
+    "songName": "绝对占有相对自由",
+    "singerName": "陈粒",
+    "language": "国语"
+  },
+  {
+    "songName": "Bluebird",
+    "singerName": "Lana Del Rey",
+    "language": "英语"
+  },
+  {
+    "songName": "克兰河",
+    "singerName": "李志",
+    "language": "国语"
+  },
+  {
+    "songName": "鸽子",
+    "singerName": "宋冬野",
+    "language": "国语"
+  },
+  {
+    "songName": "屑屑",
+    "singerName": "ChiliChill",
+    "language": "国语"
+  },
+  {
+    "songName": "小船",
+    "singerName": "陈绮贞",
+    "language": "国语"
+  },
+  {
+    "songName": "大船",
+    "singerName": "田馥甄",
+    "language": "国语"
+  },
+  {
+    "songName": "传奇",
+    "singerName": "王菲",
+    "language": "国语"
+  },
+  {
+    "songName": "打错了",
+    "singerName": "王菲",
+    "language": "国语"
+  },
+  {
+    "songName": "查克靠近",
+    "singerName": "邓紫棋",
+    "language": "国语"
+  },
+  {
+    "songName": "不想回家",
+    "singerName": "邓紫棋",
+    "language": "国语"
+  },
+  {
+    "songName": "借口",
+    "singerName": "周杰伦",
+    "language": "国语"
+  },
+  {
+    "songName": "断了的弦",
+    "singerName": "周杰伦",
+    "language": "国语"
+  },
+  {
+    "songName": "西西里",
+    "singerName": "周杰伦",
+    "language": "国语"
+  },
+  {
+    "songName": "那天下雨了",
+    "singerName": "周杰伦",
+    "language": "国语"
+  },
+  {
+    "songName": "宝贝",
+    "singerName": "张悬",
+    "language": "国语"
+  },
+  {
+    "songName": "忽然",
+    "singerName": "李志",
+    "language": "国语"
+  },
+  {
+    "songName": "WILDFLOWER",
+    "singerName": "Billie Eilish",
+    "language": "英语"
+  },
+  {
+    "songName": "BIRDS OF A FEATHER",
+    "singerName": "Billie Eilish",
+    "language": "英语"
+  },
+  {
+    "songName": "i love you",
+    "singerName": "Billie Eilish",
+    "language": "英语"
+  },
+  {
+    "songName": "衝撃",
+    "singerName": "安藤裕子",
+    "language": "日语"
+  },
+  {
+    "songName": "WHITE ALBUM",
+    "singerName": "小木曾雪菜（米泽圆）",
+    "language": "日语"
+  },
+  {
+    "songName": "届かない恋",
+    "singerName": "上原れな",
+    "language": "日语"
+  },
+  {
+    "songName": "緋色の空",
+    "singerName": "川田まみ",
+    "language": "日语"
+  },
+  {
+    "songName": "だんご大家族",
+    "singerName": "茶太",
+    "language": "日语"
+  }
+]
